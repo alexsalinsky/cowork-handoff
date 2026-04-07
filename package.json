@@ -1,0 +1,5 @@
+{
+  "name": "cowork-handoff",
+  "version": "1.0.0",
+  "description": "Claude Code skill for delegating tasks to Claude Cowork and detecting completion automatically"
+}
